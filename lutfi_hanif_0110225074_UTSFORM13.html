@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <div class="heading">
+                <h2>Cari Sivitas Akademi</h2>
+                <input class="search" type="text" 
+                placeholder="search">
+            </div>
+        </div>
+        <form action="#">
+            <div class="nama gap">
+                <label>Nama Lengkap :</label>
+                <input type="text" name="nama" placeholder="Nama Mahasiswa / Dosen">
+            </div>
+
+            <div class="asalPrdk gap">
+                <label>Asal Prodi :</label>
+                <input type="text" name="prodi" placeholder="Asal Prodi">
+            </div>
+
+            <div class="status gap">
+                <label>Status :</label>
+                <select name="status">
+                    <option>Mahasiswa</option>
+                    <option>Dosen</option>
+                </select>
+            </div>
+
+            <div class="jenisKendraan gap">
+                <div class="radio-group">
+                    <label>Jenis Kendaraan :</label>    
+                    <label><input type="radio" name="kendaraan" value="motor" checked> Motor</label>
+                    <label><input type="radio" name="kendaraan" value="mobil"> Mobil</label>
+                </div>
+            </div>
+
+            <div class="noPol gap">
+                <label>NoPol :</label>
+                <input type="text" name="nopol">
+            </div>
+
+            <div class="Merk gap">
+                <label>Merk :</label>
+                <input type="text" name="merk">
+            </div>
+
+            <div class="upload-box gap">
+                <label>Upload STNK :</label>
+                <input type="text" name="stnk">
+                <button>Browser</button>
+            </div>
+
+            <button type="submit" class="btn">Daftar</button>
+        </form>
+    </div>
+</body>
+</html>
